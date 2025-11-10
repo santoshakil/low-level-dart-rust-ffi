@@ -1,0 +1,42 @@
+# Rust
+rust/target/
+rust/Cargo.lock
+**/*.rs.bk
+!rust/.cargo/
+
+# Dart
+dart/.dart_tool/
+dart/.packages
+dart/pubspec.lock
+dart/build/
+dart/.flutter-plugins
+dart/.flutter-plugins-dependencies
+
+# Generated files
+*.so
+*.dylib
+*.dll
+*.a
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+dart/test/.test_coverage.dart
+coverage/
+*.profraw
+*.profdata
+
+# PGO artifacts
+rust/target/pgo-data/
+
+# Build logs
+scripts/build.log

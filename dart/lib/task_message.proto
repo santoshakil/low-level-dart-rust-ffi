@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+message TaskMessage {
+  int32 task_id = 1;
+  uint64 value = 2;
+  uint64 timestamp = 3;
+}
