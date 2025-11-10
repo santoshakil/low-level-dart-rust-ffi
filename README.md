@@ -391,9 +391,9 @@ This project includes advanced assembly-level optimizations for maximum performa
 ### Performance Impact
 
 **Assembly Benchmark Results**:
-- **928,333 msg/sec** (burst mode, 100μs polling)
-- **1,077 ns/op** latency
-- **4.82 bytes/msg** (protobuf)
+- **1,255,966 msg/sec** (burst mode, 100μs polling)
+- **796.20 ns/op** latency
+- **4.75 bytes/msg** (protobuf)
 - **100% delivery** rate
 
 Run the assembly benchmark:

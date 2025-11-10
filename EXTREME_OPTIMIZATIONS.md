@@ -6,15 +6,15 @@ Comprehensive guide to nuclear-level assembly and compiler optimizations impleme
 
 ### Assembly Benchmark Results
 **Burst Mode (100μs polling)**:
-- **928,333 msg/sec** throughput
-- **1,077 ns/op** latency
-- **4.82 bytes/msg** protobuf message size
+- **1,255,966 msg/sec** throughput
+- **796.20 ns/op** latency
+- **4.75 bytes/msg** protobuf message size
 - **100% delivery** rate (10,000/10,000 messages)
 
-**Ultra Benchmark (7.15 ns per call)**:
-- **Hardware Timestamp**: 7.15 ns per call (~140M calls/sec)
+**Ultra Benchmark (6.976 ns per call)**:
+- **Hardware Timestamp**: 6.976 ns per call (~143.35M calls/sec)
 - **CPU Affinity Pinning**: Successfully pins to cores 0-3
-- **Binary Size**: ~806 KB (with thin LTO)
+- **Binary Size**: ~787 KB (with thin LTO)
 
 ## 🚀 Tier 1: ARM64 Assembly Optimizations
 
